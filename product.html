@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product — Example Store</title>
+  <link rel="stylesheet" href="css/style.css">
+   <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9TY16ZTDLE"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-9TY16ZTDLE');
+</script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html">Example Store</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="product.html" style="color:#C1440E;">Product</a>
+      <a href="category.html">Category</a>
+      <a href="blog.html">Blog</a>
+    </nav>
+  </header>
+  <main>
+
+      <h1>Example Product</h1>
+      <p class="subtitle">A single product page: a common, high-value landing page (see Week 6's channel/landing-page analysis).</p>
+      <div class="card">
+        <h3>Sample Product</h3>
+        <p>Placeholder product description. In a real deployment, this is exactly the kind of page you'd want a custom "add_to_cart" or "purchase" event on (see the lecture's Custom Events slide).</p>
+        <button onclick="gtag('event', 'add_to_cart')">Add to Cart</button>
+      </div>
+      <a href="index.html">&larr; Back to Home</a>
+    
+  </main>
+  <footer>
+    Week 7 GA4 deployment lab template. STAT08008 Web Analytics. Author: James.Fennell
+  </footer>
+</body>
+</html>
